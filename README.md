@@ -54,6 +54,3 @@ class Student(models.Model):
 ## **RESULT**
 
 Thus, the program for creating a Django-based CRUD application to manage student records using ORM has been executed successfully.
-## **RESULT**
-
-Thus, the program for creating a Django-based CRUD application to manage student records using ORM has been executed successfully.
