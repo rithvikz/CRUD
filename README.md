@@ -1,4 +1,5 @@
 Ex03 Ex 03 - CRUD Web Application Development Using Django
+
 Date:13.12.2026
 AIM:
 To develop a simple CRUD (Create, Read, Update, and Delete) web application using Django and HTML to manage student records.
