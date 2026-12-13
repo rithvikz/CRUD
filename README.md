@@ -1,33 +1,20 @@
-Ex03 Ex 03 - CRUD Web Application Development Using Django
+EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
+Date: 13.12.2026
+AIM
+To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
 
-Date:13.12.2026
-AIM:
-To develop a simple CRUD (Create, Read, Update, and Delete) web application using Django and HTML to manage student records.
+ALGORITHM
+Create a Django project and an application.
+Define the Student model with the required fields (Name and Email).
+Run migrations to create the database table.
+Configure URL routing for Home, Add, Update, and Delete operations.
+Create the home() view to retrieve and display all student records.
+Create the add() view to insert a new student record into the database.
+Create the update() view to modify an existing student record using its ID.
+Create the delete() view to remove a student record using its ID.
+Design the HTML page with separate forms/buttons for Add, View, Update, and Delete operations.
+Run the Django development server and perform all CRUD operations through the web browser.
 
-DESIGN STEPS:
-Step 1:
-Clone the repository from GitHub.
-
-Step 2:
-Create Django Admin project.
-
-Step 3:
-Create a New App under the Django Admin project.
-
-Step 4:
-Add the Bootstrap CDN link inside the <head> section.
-
-Step 5:
-Insert a table element with Bootstrap table classes.
-
-Step 6:
-Construct the complete table.
-
-Step 7:
-Add a header/footer displaying copyright information.
-
-Step 8:
-Publish the website in the LocalHost.
 
 PROGRAM :
 
@@ -49,9 +36,11 @@ class Student(models.Model):
 
     def __str__(self):
         return self.name
-OUTPUT
-<img width="1612" height="701" alt="crud exp1" src="https://github.com/user-attachments/assets/d9a387d1-fb5c-4ea5-92dc-749d369fa463" />
 
+OUTPUT:
+Student Management System (CRUD Interface)
+
+<img width="1592" height="637" alt="crud exp1" src="https://github.com/user-attachments/assets/c0970186-ab01-47cb-8dfa-cc42c1f6bc42" />
 
 RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
