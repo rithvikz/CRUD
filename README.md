@@ -1,39 +1,57 @@
-# Student Management CRUD (Django)
+Ex03 Ex 03 - CRUD Web Application Development Using Django
+Date:13.12.2026
+AIM:
+To develop a simple CRUD (Create, Read, Update, and Delete) web application using Django and HTML to manage student records.
 
-A beginner-friendly Django CRUD project for student records (Create, Read, Update, Delete).
+DESIGN STEPS:
+Step 1:
+Clone the repository from GitHub.
 
-## Run in VS Code
+Step 2:
+Create Django Admin project.
 
-1. Open this folder in VS Code.
-2. Open Terminal in the project folder.
-3. Create and activate a virtual environment:
+Step 3:
+Create a New App under the Django Admin project.
 
-   **Windows**
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate
-   ```
+Step 4:
+Add the Bootstrap CDN link inside the <head> section.
 
-4. Install Django:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Create the database tables:
-   ```bash
-   python manage.py migrate
-   ```
-6. Start the server:
-   ```bash
-   python manage.py runserver
-   ```
-7. Open http://127.0.0.1:8000/
+Step 5:
+Insert a table element with Bootstrap table classes.
 
-## Features
-- Add student name and email
-- View all student records
-- Edit an existing record
-- Delete a record with confirmation
-- SQLite database and Django admin support
+Step 6:
+Construct the complete table.
 
-To create an admin account, run `python manage.py createsuperuser`, then visit
-http://127.0.0.1:8000/admin/.
+Step 7:
+Add a header/footer displaying copyright information.
+
+Step 8:
+Publish the website in the LocalHost.
+
+PROGRAM :
+
+admin.py
+from django.contrib import admin
+from .models import Student
+
+@admin.register(Student)
+class StudentAdmin(admin.ModelAdmin):
+    list_display = ("id", "name", "email")
+    search_fields = ("name", "email")
+
+models.py
+from django.db import models
+
+class Student(models.Model):
+    name = models.CharField(max_length=100)
+    email = models.EmailField(unique=True)
+
+    def __str__(self):
+        return self.name
+OUTPUT
+<img width="1612" height="701" alt="crud exp1" src="https://github.com/user-attachments/assets/d9a387d1-fb5c-4ea5-92dc-749d369fa463" />
+
+
+RESULT
+Thus the program for creating E-commerce website database using ORM hass been executed successfully
+
